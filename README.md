@@ -1,12 +1,32 @@
-# React + Vite
+# 🎨 Component Playground
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A tiny corner of the universe where I break, rebuild, and remix UI ideas.
 
-Currently, two official plugins are available:
+This is a repo where I throw random UI experiments, test wild ideas, and basically vibe with code.
+Nothing here is perfect. Nothing here is finished. Everything here is fun.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🧪 What’s this about?
 
-## Expanding the ESLint configuration
+This is where I:
+- Try out new components ✨
+- Break them 💀
+- Fix them (sometimes) 🔧
+- Try again because why not 🤷🏽‍♂️
+- And save anything that looks too good to delete 🔥
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+If it looks cool or feels smooth on hover, it probably lives here.
+
+## 🧰 Things I Play With
+- React / Next.js
+- TypeScript
+- Tailwind CSS (forever my guy)
+- Framer Motion and GSAP because animations are addictive
+- Random hooks, utilities, ideas
+- Components I may or may not use in real projects
+
+
+## 🖼️ Screenshot? Maybe later.
+If something becomes pretty enough, I’ll put a screenshot here. Until then, use your imagination 😄
+
+## 🤝 Want to Peek?
+Feel free to clone, copy, remix, steal inspiration, or just scroll for vibes.
